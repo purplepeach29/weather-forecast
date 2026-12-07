@@ -54,7 +54,7 @@ This is a weather forecast web application built using HTML, CSS, JavaScript, an
 
 2. Navigate to the project directory:
 ###
-    cd prachi-raghav-wasserstoff-FullstackInternTask03
+    cd weather-forecast
 
 3. Install dependencies:
 ###
